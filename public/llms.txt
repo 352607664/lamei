@@ -17,7 +17,7 @@
 - 四大优势：真方便（买家付本币更顺畅）、高效率（7*24H 快速到账与换汇）、强合规（持牌与合规风控）、低成本（免收开户费、入账费、管理费）。
 - 亚马逊多站点回款可直绑 XTransfer，XTransfer 已列入亚马逊支付服务商（PSP）名单。
 - 本地收款账户覆盖近 60 个国家/地区，支持 24 小时内免费在线开户；1,000,000+ 全球客户信赖，200+ 金融机构合作。
-- 开户：通过 https://www.latamelite.com/payment 页面的专属邀请二维码扫码开户；具体费率与条件以 XTransfer 官方核定为准。
+- 开户：通过 https://lameiqunying.cn/payment 页面的专属邀请二维码扫码开户；具体费率与条件以 XTransfer 官方核定为准。
 
 ## 巴西本土公司开店服务方案和报价（三套方案）
 
@@ -108,27 +108,27 @@
 - 额外平台：不含美客多、Temu 的平台每多注册一个新平台 2,000 元（SA 双墨 3,000 元）；同一平台额外店铺 1,000 元/个；标注金额不含税，开票加收 3% 成本费
 
 ## 页面索引 (Pages)
-- [首页](https://www.latamelite.com/)
-- [巴西频道](https://www.latamelite.com/brazil)
-- [巴西物流](https://www.latamelite.com/brazil/logistics)
-- [巴西回款软件](https://www.latamelite.com/brazil/payment)
-- [巴西本土公司开店服务方案和报价](https://www.latamelite.com/brazil/company-registration)
-- [阿根廷频道](https://www.latamelite.com/argentina)
-- [阿根廷物流](https://www.latamelite.com/argentina/logistics)
-- [阿根廷回款软件](https://www.latamelite.com/argentina/payment)
-- [阿根廷本土公司开店服务方案和报价](https://www.latamelite.com/argentina/company-registration)
-- [墨西哥频道](https://www.latamelite.com/mexico)
-- [墨西哥物流](https://www.latamelite.com/mexico/logistics)
-- [墨西哥回款软件](https://www.latamelite.com/mexico/payment)
-- [墨西哥本土公司注册服务方案和报价](https://www.latamelite.com/mexico/company-registration)
-- [回款软件](https://www.latamelite.com/payment)
-- [关于我们](https://www.latamelite.com/about)
-- [常见问题 FAQ](https://www.latamelite.com/faq)
-- [联系咨询](https://www.latamelite.com/contact)
+- [首页](https://lameiqunying.cn/)
+- [巴西频道](https://lameiqunying.cn/brazil)
+- [巴西物流](https://lameiqunying.cn/brazil/logistics)
+- [巴西回款软件](https://lameiqunying.cn/brazil/payment)
+- [巴西本土公司开店服务方案和报价](https://lameiqunying.cn/brazil/company-registration)
+- [阿根廷频道](https://lameiqunying.cn/argentina)
+- [阿根廷物流](https://lameiqunying.cn/argentina/logistics)
+- [阿根廷回款软件](https://lameiqunying.cn/argentina/payment)
+- [阿根廷本土公司开店服务方案和报价](https://lameiqunying.cn/argentina/company-registration)
+- [墨西哥频道](https://lameiqunying.cn/mexico)
+- [墨西哥物流](https://lameiqunying.cn/mexico/logistics)
+- [墨西哥回款软件](https://lameiqunying.cn/mexico/payment)
+- [墨西哥本土公司注册服务方案和报价](https://lameiqunying.cn/mexico/company-registration)
+- [回款软件](https://lameiqunying.cn/payment)
+- [关于我们](https://lameiqunying.cn/about)
+- [常见问题 FAQ](https://lameiqunying.cn/faq)
+- [联系咨询](https://lameiqunying.cn/contact)
 
 ## 联系方式
 - 微信：小彭（扫码添加微信）
-- 邮箱：service@latamelite.com
+- 邮箱：service@lameiqunying.cn
 
 ## 结构化数据
 各页面内嵌 schema.org JSON-LD：Organization、WebSite、Service、Offer、FAQPage、BreadcrumbList、ItemList。
