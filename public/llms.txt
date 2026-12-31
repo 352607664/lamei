@@ -128,7 +128,6 @@
 
 ## 联系方式
 - 微信：小彭（扫码添加微信）
-- 邮箱：service@lameiqunying.cn
 
 ## 结构化数据
 各页面内嵌 schema.org JSON-LD：Organization、WebSite、Service、Offer、FAQPage、BreadcrumbList、ItemList。

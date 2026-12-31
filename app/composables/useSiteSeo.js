@@ -55,7 +55,6 @@ export function organizationJsonLd() {
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer service',
-      email: SITE.contact.email,
       availableLanguage: ['Chinese', 'Spanish', 'Portuguese']
     }
   }

@@ -37,7 +37,6 @@ import { NAV_COUNTRIES, SITE } from '~/data/site'
           <NuxtLink to="/about">关于我们</NuxtLink>
           <NuxtLink to="/faq">常见问题</NuxtLink>
           <NuxtLink to="/contact">联系咨询</NuxtLink>
-          <li>邮箱：{{ SITE.contact.email }}</li>
           <li>微信：{{ SITE.contact.wechat }}</li>
         </div>
       </div>

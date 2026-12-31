@@ -1,5 +1,5 @@
 // 拉美群英会 — 站点核心数据（SEO / GEO 事实源）
-// 域名、邮箱等集中配置见项目根目录 site.config.mjs
+// 域名等集中配置见项目根目录 site.config.mjs
 import { SITE_CONFIG } from '../../site.config.mjs'
 
 export const SITE = {
@@ -14,8 +14,7 @@ export const SITE = {
   icp: SITE_CONFIG.icp,
   contact: {
     wechat: SITE_CONFIG.wechat,
-    wechatQr: '/images/wechat-qr.jpg',
-    email: SITE_CONFIG.email
+    wechatQr: '/images/wechat-qr.jpg'
   }
 }
 

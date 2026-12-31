@@ -182,7 +182,6 @@ ${ROUTES.map(r => `- [${r.title}](${domain}${r.path})`).join('\n')}
 
 ## 联系方式
 - 微信：${SITE_CONFIG.wechat}
-- 邮箱：${SITE_CONFIG.email}
 
 ## 结构化数据
 各页面内嵌 schema.org JSON-LD：Organization、WebSite、Service、Offer、FAQPage、BreadcrumbList、ItemList。

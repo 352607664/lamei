@@ -1,13 +1,11 @@
 // ============================================================
 // 拉美群英会 — 全站唯一配置文件
-// 只需修改这里的 domain 和 email，执行 npm run build 即可全站生效
+// 只需修改这里的 domain，执行 npm run build 即可全站生效
 // （canonical / OG / sitemap / robots / llms.txt / JSON-LD 自动联动）
 // ============================================================
 export const SITE_CONFIG = {
   // 正式域名（不要带末尾斜杠，例如 https://www.example.com）
   domain: 'https://lameiqunying.cn',
-  // 联系邮箱
-  email: 'service@lameiqunying.cn',
   // 联系微信号说明
   wechat: '小彭（扫码添加微信）',
   // ICP 备案号（上线后填写，留空则不显示备案行）

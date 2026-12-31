@@ -34,7 +34,6 @@ useSiteSeo({
             <div class="info-card" style="margin-top: 26px; box-shadow: none;">
               <div class="info-row"><span>使命</span><strong>{{ SITE.slogan }}</strong></div>
               <div class="info-row"><span>微信</span><strong>{{ SITE.contact.wechat }}</strong></div>
-              <div class="info-row"><span>邮箱</span><strong>{{ SITE.contact.email }}</strong></div>
               <div class="info-row"><span>覆盖国家</span><strong>巴西 · 阿根廷 · 墨西哥</strong></div>
               <div class="info-row"><span>服务范围</span><strong>物流 · 回款软件 · 本土公司注册 · 财税合规</strong></div>
             </div>
