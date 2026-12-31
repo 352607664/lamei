@@ -6,6 +6,7 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
   devtools: { enabled: false },
   srcDir: 'app/',
+  dir: { public: '../public' },
   css: ['~/assets/css/main.css'],
   app: {
     head: {
