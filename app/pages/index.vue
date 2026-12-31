@@ -169,15 +169,15 @@ useSiteSeo({
         <div class="section-head">
           <span class="eyebrow">透明报价示例</span>
           <h2>阿根廷本土公司开店服务方案和报价</h2>
-          <p>三套方案可选：方案一为 SRL 本土公司 + 合规双法人架构（32,000 CNY 起）；方案二为「{{ ARGENTINA_QUOTE.source }}」SA / SAS / SRL 多主体方案（SRL 2 店铺 46,800 RMB 起）；方案三为全包方案 3 万人民币（含法人+地址+本土公司注册+税号+美客多店铺，质保一年）。</p>
+          <p>三套方案可选：方案一（拉美方舟 · 推荐）源头服务商，一个主体可开 5 个美客多店铺（客户拿 1 个，其余 4 个不卖给其他客户），SRL 1 店铺 39,800 RMB 起；方案二为 SRL 本土公司 + 合规双法人架构（32,000 CNY 起）；方案三为全包方案 3 万人民币（含法人+地址+本土公司注册+税号+美客多店铺，质保一年）。</p>
         </div>
         <div class="grid grid-3" style="margin-bottom: 26px;">
           <div class="card" style="border-top: 4px solid var(--orange);">
-            <span class="tag orange">方案一</span>
-            <h3 style="margin: 10px 0 4px;">合规双法人架构 · SRL 本土店</h3>
-            <p style="margin-bottom: 16px;">拒绝挂名风险，全合规纳税，{{ ARGENTINA_SRL_QUOTE.highlights[2].value }}{{ ARGENTINA_SRL_QUOTE.highlights[2].unit }}交付。</p>
+            <span class="tag orange">方案一 · 推荐</span>
+            <h3 style="margin: 10px 0 4px;">{{ ARGENTINA_QUOTE.source }} · 多主体方案</h3>
+            <p style="margin-bottom: 16px;">源头服务商，一个主体可开 5 个美客多店铺：客户拿 1 个，另外 4 个也不会卖给其他客户；覆盖 SA / SAS / SRL 主体注册与财税托管。</p>
             <div class="highlight-grid" style="grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 0;">
-              <div v-for="h in ARGENTINA_SRL_QUOTE.highlights.slice(0, 4)" :key="h.label" class="highlight" style="padding: 14px 16px;">
+              <div v-for="h in ARGENTINA_QUOTE.highlights.slice(0, 4)" :key="h.label" class="highlight" style="padding: 14px 16px;">
                 <span style="font-size: 12px;">{{ h.label }}</span>
                 <strong style="font-size: 22px;">{{ h.value }}<small style="font-size: 11px;">{{ h.unit }}</small></strong>
               </div>
@@ -185,10 +185,10 @@ useSiteSeo({
           </div>
           <div class="card" style="border-top: 4px solid var(--navy);">
             <span class="tag">方案二</span>
-            <h3 style="margin: 10px 0 4px;">{{ ARGENTINA_QUOTE.source }} · 多主体方案</h3>
-            <p style="margin-bottom: 16px;">覆盖 SA / SAS / SRL 主体注册与财税托管，适配不同股东结构与店铺数量。</p>
+            <h3 style="margin: 10px 0 4px;">合规双法人架构 · SRL 本土店</h3>
+            <p style="margin-bottom: 16px;">拒绝挂名风险，全合规纳税，{{ ARGENTINA_SRL_QUOTE.highlights[2].value }}{{ ARGENTINA_SRL_QUOTE.highlights[2].unit }}交付。</p>
             <div class="highlight-grid" style="grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 0;">
-              <div v-for="h in ARGENTINA_QUOTE.highlights" :key="h.label" class="highlight" style="padding: 14px 16px; border-top-color: var(--navy);">
+              <div v-for="h in ARGENTINA_SRL_QUOTE.highlights.slice(0, 4)" :key="h.label" class="highlight" style="padding: 14px 16px; border-top-color: var(--navy);">
                 <span style="font-size: 12px;">{{ h.label }}</span>
                 <strong style="font-size: 22px; color: var(--navy);">{{ h.value }}<small style="font-size: 11px;">{{ h.unit }}</small></strong>
               </div>

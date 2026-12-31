@@ -3,8 +3,8 @@ import { ARGENTINA_QUOTE, ARGENTINA_SRL_QUOTE, ARGENTINA_FULL_QUOTE, GLOBAL_FAQ,
 import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 const argentina = getCountry('argentina')
-const title = '阿根廷本土公司开店服务方案和报价｜三套方案 · 全包 3 万 / SRL 32000 元起'
-const desc = '阿根廷本土公司开店三套方案：方案一 SRL 本土公司 + 合规双法人架构，32,000 CNY 含 1 个美客多店铺，维护费 2,000 元/月，4-6 周交付；方案二（拉美方舟）SRL 含 1 店铺 39,800 RMB / 2 店铺 46,800 RMB / 5 店铺 69,800 RMB，含财税托管；方案三全包方案 3 万人民币，含稳定法人+地址+本土公司注册+本地税号+美客多本土企业店铺，法人维护/做账报税 2,000 元/月 + 6%，质保一年，1 个月交付。'
+const title = '阿根廷本土公司开店服务方案和报价｜三套方案 · 拉美方舟推荐 / 全包 3 万 / SRL 32000 元起'
+const desc = '阿根廷本土公司开店三套方案：方案一（拉美方舟 · 推荐）源头服务商，一个主体可开 5 个美客多店铺（客户拿 1 个，其余 4 个不卖给其他客户），SRL 含 1 店铺 39,800 RMB / 2 店铺 46,800 RMB / 5 店铺 69,800 RMB，含财税托管；方案二 SRL 本土公司 + 合规双法人架构，32,000 CNY 含 1 个美客多店铺，维护费 2,000 元/月，4-6 周交付；方案三全包方案 3 万人民币，含稳定法人+地址+本土公司注册+本地税号+美客多本土企业店铺，法人维护/做账报税 2,000 元/月 + 6%，质保一年，1 个月交付。'
 const path = '/argentina/company-registration'
 
 const faqs = [
@@ -39,19 +39,19 @@ const offerJsonLd = {
     },
     {
       '@type': 'ListItem',
-      position: 3,
+      position: 4,
       name: '方案二：SRL 本土公司 + 合规双法人架构开店（含 1 个美客多店铺）',
       offers: { '@type': 'Offer', price: '32000', priceCurrency: 'CNY', description: '开店费用，含合规双法人架构与 1 个美客多店铺' }
     },
     {
       '@type': 'ListItem',
-      position: 4,
+      position: 5,
       name: '方案二：SRL 本土店维护费',
       offers: { '@type': 'Offer', price: '2000', priceCurrency: 'CNY', description: '每月维护费' }
     },
     {
       '@type': 'ListItem',
-      position: 5,
+      position: 6,
       name: '方案三：全包方案（含稳定法人+地址+本土公司注册+税号+美客多本土企业店铺）',
       offers: { '@type': 'Offer', price: '30000', priceCurrency: 'CNY', description: '3 万人民币全包，质保一年，签约后 1 个月交付' }
     }
@@ -94,31 +94,36 @@ useSiteSeo({
           <span>本土公司开店报价</span>
         </nav>
         <h1>🇦🇷 阿根廷本土公司开店服务方案和报价</h1>
-        <p class="lead">三套可选方案：方案一为 SRL 本土公司 + 合规双法人架构（32,000 CNY 起）；方案二（拉美方舟）覆盖 SA / SAS / SRL 主体注册与财税托管；方案三为全包方案 3 万人民币（含法人+地址+本土公司注册+税号+美客多店铺，质保一年）。价格透明、流程清晰。</p>
+        <p class="lead">三套可选方案：方案一（拉美方舟 · 推荐）覆盖 SA / SAS / SRL 主体注册与财税托管，源头服务商，一个主体可开 5 个美客多店铺（客户拿 1 个，其余 4 个不卖给其他客户）；方案二为 SRL 本土公司 + 合规双法人架构（32,000 CNY 起）；方案三为全包方案 3 万人民币（含法人+地址+本土公司注册+税号+美客多店铺，质保一年）。价格透明、流程清晰。</p>
       </div>
     </section>
 
-    <!-- 方案一：合规双法人架构 SRL 本土店 -->
+    <!-- 方案一：拉美方舟报价表（推荐） -->
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">方案一 · 推荐</span>
+          <span class="eyebrow">方案一 · 推荐 · 源头服务商</span>
+          <h2>{{ ARGENTINA_QUOTE.title }}</h2>
+          <p>数据来源：{{ ARGENTINA_QUOTE.source }}。源头服务商，一个主体可以开五个美客多店铺，客户拿一个，我们另外四个也不会卖给其他客户；深耕阿根廷 30 年，自有清关行、物流、海外仓、律所等资源，员工数超 200 人；涵盖 SA、SAS、SRL 主体注册、交付美客多店铺数量、税务板块三种方案与税务申报规则。</p>
+          <div class="tag-row" style="margin-top: 12px;">
+            <span class="tag orange">推荐 · 源头服务商</span>
+            <span class="tag orange">一个主体可开 5 个美客多店铺</span>
+            <span class="tag orange">客户拿 1 个，其余 4 个不卖给其他客户</span>
+          </div>
+        </div>
+        <QuoteTable />
+      </div>
+    </section>
+
+    <!-- 方案二：合规双法人架构 SRL 本土店 -->
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">方案二 · 合规双法人</span>
           <h2>{{ ARGENTINA_SRL_QUOTE.title }}</h2>
           <p>{{ ARGENTINA_SRL_QUOTE.subtitle }}：合规双法人架构，拒绝挂名风险，全合规纳税，价格透明、交付清晰。</p>
         </div>
         <QuoteTableSrl />
-      </div>
-    </section>
-
-    <!-- 方案二：拉美方舟报价表 -->
-    <section class="section bg-white">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">方案二 · 多主体可选</span>
-          <h2>{{ ARGENTINA_QUOTE.title }}</h2>
-          <p>数据来源：{{ ARGENTINA_QUOTE.source }}。深耕阿根廷 30 年，自有清关行、物流、海外仓、律所等资源，员工数超 200 人；涵盖 SA、SAS、SRL 主体注册、交付美客多店铺数量、税务板块三种方案与税务申报规则。</p>
-        </div>
-        <QuoteTable />
       </div>
     </section>
 
@@ -137,7 +142,7 @@ useSiteSeo({
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">方案一 · 合规与税务</span>
+          <span class="eyebrow">方案二 · 合规与税务</span>
           <h2>合规双法人架构 · 全合规纳税</h2>
           <p>拒绝挂名风险，搭建符合阿根廷当地法律要求的管理架构，配合税务筹划实现稳健经营。</p>
         </div>
