@@ -17,7 +17,7 @@ export default defineNuxtConfig({
       title: `${SITE_CONFIG.name} — ${SITE_CONFIG.slogan}`,
       meta: [
         { name: 'description', content: '拉美群英会对接巴西、阿根廷、墨西哥一流服务商资源，提供物流、回款软件、本土公司注册与财税合规服务，帮中国卖家节约考察与筛选服务商的时间。' },
-        { name: 'keywords', content: '拉美群英会,巴西物流,阿根廷公司注册,墨西哥回款软件,拉美电商服务商,美客多本土店,拉美合规入驻' },
+        { name: 'keywords', content: '拉美群英会,巴西本土店注册,美客多注册本土店,阿根廷美客多本土店注册,墨西哥美客多本土店注册,巴达通,巴盾,域外,巴税通,联合登陆,万域达,巴西物流,阿根廷公司注册,墨西哥回款软件,拉美电商服务商,拉美合规入驻' },
         { name: 'author', content: SITE_CONFIG.name },
         { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1' },
         { property: 'og:type', content: 'website' },

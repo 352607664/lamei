@@ -55,7 +55,7 @@ const offerJsonLd = {
 useSiteSeo({
   title,
   description: desc,
-  keywords: '巴西本土公司开店,巴西公司注册报价,巴西CNPJ,巴西本土店,巴达通,巴盾,感汇跨境企服,美客多巴西,巴西简易税制,巴西税务统筹',
+  keywords: '巴西本土店注册,巴西本土公司开店,巴西公司注册报价,巴西CNPJ,巴西本土店,巴达通,巴盾,感汇跨境企服,域外,巴税通,联合登陆,万域达,美客多注册本土店,美客多巴西,巴西简易税制,巴西税务统筹',
   path,
   jsonLd: [
     breadcrumbJsonLd([
@@ -146,6 +146,25 @@ useSiteSeo({
         <FaqAccordion :items="faqs" />
         <div style="text-align: center; margin-top: 28px;">
           <NuxtLink to="/contact" class="btn btn-primary">咨询适合我的落地方案 →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head center" style="margin-bottom: 14px;">
+          <span class="eyebrow">相关搜索</span>
+        </div>
+        <div class="tag-row" style="justify-content: center;">
+            <span class="tag">巴西本土店注册</span>
+            <span class="tag">美客多注册本土店</span>
+            <span class="tag">巴达通</span>
+            <span class="tag">巴盾</span>
+            <span class="tag">域外</span>
+            <span class="tag">巴税通</span>
+            <span class="tag">联合登陆</span>
+            <span class="tag">万域达</span>
         </div>
       </div>
     </section>

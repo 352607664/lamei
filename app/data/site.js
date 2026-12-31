@@ -27,7 +27,7 @@ export const COUNTRIES = [
     tagline: '拉美最大电商市场，本土合规与高效清关是关键',
     heroTitle: '巴西本土公司开店与物流服务商对接',
     heroDesc: '巴西是拉美体量最大的电商市场，税号（CNPJ）、清关与合规规则复杂。拉美群英会为您对接经实测的巴西本土公司开店（巴达通 / 巴盾 / 感汇）、物流与合规服务商，省去逐家考察的时间；回款软件请见独立「回款软件」频道（XTransfer）。',
-    keywords: '巴西物流,巴西本土公司开店,巴西公司注册报价,巴西CNPJ,巴西本土店,美客多巴西,巴西清关,巴西电商服务商',
+    keywords: '巴西本土店注册,巴西本土公司开店,巴西公司注册报价,巴西CNPJ,巴西本土店,美客多巴西,美客多注册本土店,巴达通,巴盾,域外,巴税通,联合登陆,万域达,巴西清关,巴西电商服务商',
     services: ['logistics', 'payment', 'company-registration'],
     marketFacts: [
       { label: '市场定位', value: '拉美规模最大的电商市场，平台以美客多（Mercado Livre）、Shopee、TikTok Shop 为主' },
@@ -48,7 +48,7 @@ export const COUNTRIES = [
     tagline: '本土公司开店三套方案：合规双法人 32,000 元起、SA/SAS/SRL 多主体可选、全包方案 3 万元',
     heroTitle: '阿根廷本土公司开店与服务商对接',
     heroDesc: '阿根廷以美客多（Mercado Libre）为核心阵地，本土公司主体（SA / SAS / SRL）与合规双法人架构是落地关键。拉美群英会提供两套透明报价方案与一流服务商对接，让落地路径清晰可控。',
-    keywords: '阿根廷本土店,阿根廷公司注册,阿根廷SRL,合规双法人架构,阿根廷物流,美客多阿根廷,阿根廷开店报价,阿根廷税务筹划',
+    keywords: '阿根廷美客多本土店注册,阿根廷本土店,阿根廷公司注册,阿根廷SRL,合规双法人架构,阿根廷物流,美客多阿根廷,美客多注册本土店,阿根廷开店报价,阿根廷税务筹划',
     services: ['logistics', 'payment', 'company-registration'],
     marketFacts: [
       { label: '核心平台', value: '美客多（Mercado Libre）在阿根廷占据主导地位，本土公司主体更利于店铺稳定经营' },
@@ -68,7 +68,7 @@ export const COUNTRIES = [
     tagline: '近岸制造与消费红利，物流与本地回款是增长支点',
     heroTitle: '墨西哥本土公司开店与物流服务商对接',
     heroDesc: '墨西哥承接近岸供应链转移，美客多、Amazon、TikTok Shop 增长迅速。RFC 税号与清关直接影响经营效率，拉美群英会帮您对接可靠的墨西哥本土公司开店（深圳辰尔 / 洲渡）、物流与合规服务商；回款软件请见独立「回款软件」频道（XTransfer）。',
-    keywords: '墨西哥物流,墨西哥本土公司开店,墨西哥公司注册报价,墨西哥RFC,墨西哥本土店,美客多墨西哥,墨西哥清关,墨西哥电商服务商',
+    keywords: '墨西哥美客多本土店注册,墨西哥本土公司开店,墨西哥公司注册报价,墨西哥RFC,墨西哥本土店,美客多墨西哥,美客多注册本土店,墨西哥清关,墨西哥电商服务商',
     services: ['logistics', 'payment', 'company-registration'],
     marketFacts: [
       { label: '市场定位', value: '拉美第二大电商市场，靠近北美供应链，跨境与本土店并行增长' },

@@ -7,7 +7,7 @@ import {
 useSiteSeo({
   title: `${SITE.name} — ${SITE.slogan}｜巴西·阿根廷·墨西哥服务商对接`,
   description: SITE.description,
-  keywords: '拉美群英会,让拉美没有难做的生意,巴西物流,阿根廷公司注册,墨西哥回款软件,拉美服务商对接,美客多本土店',
+  keywords: '拉美群英会,让拉美没有难做的生意,巴西本土店注册,美客多注册本土店,阿根廷美客多本土店注册,墨西哥美客多本土店注册,巴达通,巴盾,域外,巴税通,联合登陆,万域达,巴西物流,阿根廷公司注册,墨西哥回款软件,拉美服务商对接,美客多本土店',
   path: '/',
   jsonLd: [
     organizationJsonLd(),

@@ -55,7 +55,7 @@ const offerJsonLd = {
 useSiteSeo({
   title,
   description: desc,
-  keywords: '墨西哥本土公司注册,墨西哥公司注册报价,墨西哥RFC税号,墨西哥SAS,墨西哥SA,深圳辰尔财务,洲渡电子商务,美客多墨西哥,墨西哥本土店,墨西哥开店',
+  keywords: '墨西哥美客多本土店注册,墨西哥本土公司注册,墨西哥公司注册报价,墨西哥RFC税号,墨西哥SAS,墨西哥SA,美客多注册本土店,深圳辰尔财务,洲渡电子商务,美客多墨西哥,墨西哥本土店,墨西哥开店',
   path,
   jsonLd: [
     breadcrumbJsonLd([
@@ -131,6 +131,20 @@ useSiteSeo({
         <FaqAccordion :items="faqs" />
         <div style="text-align: center; margin-top: 28px;">
           <NuxtLink to="/contact" class="btn btn-primary">咨询适合我的落地方案 →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" style="padding-bottom: 0;">
+      <div class="container">
+        <div class="section-head center" style="margin-bottom: 14px;">
+          <span class="eyebrow">相关搜索</span>
+        </div>
+        <div class="tag-row" style="justify-content: center;">
+          <span class="tag">墨西哥美客多本土店注册</span>
+          <span class="tag">美客多注册本土店</span>
+          <span class="tag">墨西哥本土店注册</span>
+          <span class="tag">墨西哥公司注册报价</span>
         </div>
       </div>
     </section>

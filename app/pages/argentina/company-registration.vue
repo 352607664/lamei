@@ -61,7 +61,7 @@ const offerJsonLd = {
 useSiteSeo({
   title,
   description: desc,
-  keywords: '阿根廷本土店报价,阿根廷公司注册报价,美客多阿根廷本土店,阿根廷SRL注册,阿根廷SA,SAS,SRL,合规双法人架构,阿根廷开店30000,阿根廷开店32000,阿根廷税务筹划',
+  keywords: '阿根廷美客多本土店注册,阿根廷本土店报价,阿根廷公司注册报价,美客多阿根廷本土店,美客多注册本土店,阿根廷SRL注册,阿根廷SA,SAS,SRL,合规双法人架构,阿根廷开店30000,阿根廷开店32000,阿根廷税务筹划',
   path,
   jsonLd: [
     breadcrumbJsonLd([
@@ -175,6 +175,21 @@ useSiteSeo({
         <FaqAccordion :items="faqs" />
         <div style="text-align: center; margin-top: 28px;">
           <NuxtLink to="/contact" class="btn btn-primary">咨询适合我的落地方案 →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head center" style="margin-bottom: 14px;">
+          <span class="eyebrow">相关搜索</span>
+        </div>
+        <div class="tag-row" style="justify-content: center;">
+            <span class="tag">阿根廷美客多本土店注册</span>
+            <span class="tag">美客多注册本土店</span>
+            <span class="tag">阿根廷本土店注册</span>
+            <span class="tag">阿根廷公司注册报价</span>
         </div>
       </div>
     </section>
