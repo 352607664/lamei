@@ -25,6 +25,16 @@ const displayRows = computed(() => rows.map((row, i) => {
       </div>
     </div>
 
+    <div v-if="ARGENTINA_QUOTE.strengths?.length" class="xt-tax-block" style="margin-bottom: 22px;">
+      <div class="xt-tax-head">
+        <span class="eyebrow" style="margin-bottom: 6px;">拉美方舟 · 公司实力</span>
+        <h3>深耕阿根廷 30 年，自有全链条资源</h3>
+      </div>
+      <ul class="quote-notes">
+        <li v-for="st in ARGENTINA_QUOTE.strengths" :key="st">{{ st }}</li>
+      </ul>
+    </div>
+
     <p class="table-scroll-hint">← 左右滑动查看完整报价表格 →</p>
     <div class="table-wrap">
       <table class="quote-table">
@@ -47,6 +57,22 @@ const displayRows = computed(() => rows.map((row, i) => {
           </tr>
         </tbody>
       </table>
+    </div>
+
+    <div v-if="ARGENTINA_QUOTE.taxPlans?.length" class="xt-tax-block">
+      <div class="xt-tax-head">
+        <span class="eyebrow" style="margin-bottom: 6px;">税务板块</span>
+        <h3>三种税务方案可选</h3>
+      </div>
+      <div class="xt-tax-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div v-for="tp in ARGENTINA_QUOTE.taxPlans" :key="tp.name" class="xt-tax-item">
+          <span style="font-size: 15px; color: var(--navy); font-weight: 800;">{{ tp.name }}</span>
+          <strong style="font-size: 15px; line-height: 1.6;">{{ tp.desc }}</strong>
+        </div>
+      </div>
+      <p style="font-size: 13px; color: var(--muted); margin-top: 14px; line-height: 1.7;">
+        {{ ARGENTINA_QUOTE.taxPlanNote }}
+      </p>
     </div>
 
     <div class="notice-box">

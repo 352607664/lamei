@@ -4,7 +4,7 @@ import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/compos
 
 const argentina = getCountry('argentina')
 const title = '阿根廷本土公司开店服务方案和报价｜三套方案 · 全包 3 万 / SRL 32000 元起'
-const desc = '阿根廷本土公司开店三套方案：方案一 SRL 本土公司 + 合规双法人架构，32,000 CNY 含 1 个美客多店铺，维护费 2,000 元/月，4-6 周交付；方案二（拉美方舟）SRL 含 2 店铺 46,800 RMB / 5 店铺 69,800 RMB，含财税托管；方案三全包方案 3 万人民币，含稳定法人+地址+本土公司注册+本地税号+美客多本土企业店铺，法人维护/做账报税 2,000 元/月 + 6%，质保一年，1 个月交付。'
+const desc = '阿根廷本土公司开店三套方案：方案一 SRL 本土公司 + 合规双法人架构，32,000 CNY 含 1 个美客多店铺，维护费 2,000 元/月，4-6 周交付；方案二（拉美方舟）SRL 含 1 店铺 39,800 RMB / 2 店铺 46,800 RMB / 5 店铺 69,800 RMB，含财税托管；方案三全包方案 3 万人民币，含稳定法人+地址+本土公司注册+本地税号+美客多本土企业店铺，法人维护/做账报税 2,000 元/月 + 6%，质保一年，1 个月交付。'
 const path = '/argentina/company-registration'
 
 const faqs = [
@@ -22,12 +22,18 @@ const offerJsonLd = {
     {
       '@type': 'ListItem',
       position: 1,
+      name: '方案一：拉美方舟 SRL 公司注册（含 1 个美客多店铺）',
+      offers: { '@type': 'Offer', price: '39800', priceCurrency: 'CNY' }
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
       name: '方案一：拉美方舟 SRL 公司注册（含 2 个美客多店铺）',
       offers: { '@type': 'Offer', price: '46800', priceCurrency: 'CNY' }
     },
     {
       '@type': 'ListItem',
-      position: 2,
+      position: 3,
       name: '方案一：拉美方舟 SRL 公司注册（含 5 个美客多店铺）',
       offers: { '@type': 'Offer', price: '69800', priceCurrency: 'CNY' }
     },
@@ -110,7 +116,7 @@ useSiteSeo({
         <div class="section-head">
           <span class="eyebrow">方案二 · 多主体可选</span>
           <h2>{{ ARGENTINA_QUOTE.title }}</h2>
-          <p>数据来源：{{ ARGENTINA_QUOTE.source }}。涵盖 SA、SAS、SRL 主体注册、交付美客多店铺数量、备注说明与税务申报规则。</p>
+          <p>数据来源：{{ ARGENTINA_QUOTE.source }}。深耕阿根廷 30 年，自有清关行、物流、海外仓、律所等资源，员工数超 200 人；涵盖 SA、SAS、SRL 主体注册、交付美客多店铺数量、税务板块三种方案与税务申报规则。</p>
         </div>
         <QuoteTable />
       </div>
