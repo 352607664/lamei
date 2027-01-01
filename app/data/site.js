@@ -26,9 +26,9 @@ export const COUNTRIES = [
     flag: '🇧🇷',
     tagline: '拉美最大电商市场，本土合规与高效清关是关键',
     heroTitle: '巴西本土公司开店与物流服务商对接',
-    heroDesc: '巴西是拉美体量最大的电商市场，税号（CNPJ）、清关与合规规则复杂。拉美群英会为您对接经实测的巴西本土公司开店（巴达通 / 巴盾 / 感汇）、物流与合规服务商，省去逐家考察的时间；回款软件请见独立「回款软件」频道（XTransfer）。',
+    heroDesc: '巴西是拉美体量最大的电商市场，税号（CNPJ）、清关与合规规则复杂。拉美群英会为您对接经实测的巴西本土公司开店（巴达通 / 巴盾 / 感汇）、物流与合规服务商，省去逐家考察的时间。',
     keywords: '巴西本土店注册,巴西本土公司开店,巴西公司注册报价,巴西CNPJ,巴西本土店,美客多巴西,美客多注册本土店,巴达通,巴盾,域外,巴税通,联合登陆,万域达,巴西清关,巴西电商服务商',
-    services: ['logistics', 'payment', 'company-registration'],
+    services: ['logistics', 'company-registration'],
     marketFacts: [
       { label: '市场定位', value: '拉美规模最大的电商市场，平台以美客多（Mercado Livre）、Shopee、TikTok Shop 为主' },
       { label: '合规要点', value: '本土主体需 CNPJ 税号，进口清关涉及 NCM 编码与 ICMS 州税' },
@@ -49,7 +49,7 @@ export const COUNTRIES = [
     heroTitle: '阿根廷本土公司开店与服务商对接',
     heroDesc: '阿根廷以美客多（Mercado Libre）为核心阵地，本土公司主体（SA / SAS / SRL）与合规双法人架构是落地关键。拉美群英会提供两套透明报价方案与一流服务商对接，让落地路径清晰可控。',
     keywords: '阿根廷美客多本土店注册,阿根廷本土店,阿根廷公司注册,阿根廷SRL,合规双法人架构,阿根廷物流,美客多阿根廷,美客多注册本土店,阿根廷开店报价,阿根廷税务筹划',
-    services: ['logistics', 'payment', 'company-registration'],
+    services: ['logistics', 'company-registration'],
     marketFacts: [
       { label: '核心平台', value: '美客多（Mercado Libre）在阿根廷占据主导地位，本土公司主体更利于店铺稳定经营' },
       { label: '主体类型', value: '常见公司形式包括 SA（股份公司）、SAS（简易股份公司）、SRL（有限责任公司）；另有 SRL 本土公司 + 合规双法人架构方案可选' },
@@ -67,9 +67,9 @@ export const COUNTRIES = [
     flag: '🇲🇽',
     tagline: '近岸制造与消费红利，物流与本地回款是增长支点',
     heroTitle: '墨西哥本土公司开店与物流服务商对接',
-    heroDesc: '墨西哥承接近岸供应链转移，美客多、Amazon、TikTok Shop 增长迅速。RFC 税号与清关直接影响经营效率，拉美群英会帮您对接可靠的墨西哥本土公司开店（深圳辰尔 / 洲渡）、物流与合规服务商；回款软件请见独立「回款软件」频道（XTransfer）。',
+    heroDesc: '墨西哥承接近岸供应链转移，美客多、Amazon、TikTok Shop 增长迅速。RFC 税号与清关直接影响经营效率，拉美群英会帮您对接可靠的墨西哥本土公司开店（深圳辰尔 / 洲渡）、物流与合规服务商。',
     keywords: '墨西哥美客多本土店注册,墨西哥本土公司开店,墨西哥公司注册报价,墨西哥RFC,墨西哥本土店,美客多墨西哥,美客多注册本土店,墨西哥清关,墨西哥电商服务商',
-    services: ['logistics', 'payment', 'company-registration'],
+    services: ['logistics', 'company-registration'],
     marketFacts: [
       { label: '市场定位', value: '拉美第二大电商市场，靠近北美供应链，跨境与本土店并行增长' },
       { label: '合规要点', value: '本土经营需 RFC 税号，进口清关与 IVA 税务申报需本地合规支持' },
@@ -77,8 +77,7 @@ export const COUNTRIES = [
     ],
     faq: [
       { q: '墨西哥做本土店需要什么税号？', a: '在墨西哥以本土主体经营，通常需要 RFC 税号及相应的财税申报支持。具体主体与税务方案应按经营类目、平台与股东结构确定。' },
-      { q: '墨西哥本土公司注册大概多少钱？', a: '目前对接两家服务商：深圳辰尔财务（SA 双公司）注册 26,500 元/公司，两家公司合卖 50,000 元，记账报税 1,600 元/家/月，最快 2 个月下号，税号独家享有、无营业额限制；洲渡电子商务有 RFC 税号 / SAS 单平台 1.5 万起、SAS 代注册公司（一）2 万、（二）3 万、SA 双墨 5 万、SAS 升级 SA 2 万，做账首年免费，质保 1-3 年。' },
-      { q: '墨西哥回款软件主要解决什么问题？', a: '主要解决平台货款归集、本地账户收款、结汇与对账效率问题，帮助卖家缩短回款周期、降低汇兑与合规风险。' }
+      { q: '墨西哥本土公司注册大概多少钱？', a: '目前对接两家服务商：深圳辰尔财务（SA 双公司）注册 26,500 元/公司，两家公司合卖 50,000 元，记账报税 1,600 元/家/月，最快 2 个月下号，税号独家享有、无营业额限制；洲渡电子商务有 RFC 税号 / SAS 单平台 1.5 万起、SAS 代注册公司（一）2 万、（二）3 万、SA 双墨 5 万、SAS 升级 SA 2 万，做账首年免费，质保 1-3 年。' }
     ]
   }
 ]
@@ -458,6 +457,7 @@ export const GLOBAL_FAQ = [
   },
   {
     q: '阿根廷本土店报价有哪些方案？',
+    country: 'argentina',
     a: '目前提供三套方案：方案一（拉美方舟 · 推荐）源头服务商，一个主体可以开 5 个美客多店铺（客户拿 1 个，另外 4 个不会卖给其他客户），涵盖 SA / SAS / SRL 公司注册与财税托管，SRL 含 1 个美客多店铺 39,800 RMB、含 2 个店铺 46,800 RMB、含 5 个店铺 69,800 RMB，财税托管 5,000 RMB/月（2 店铺）或 8,000 RMB/月（5 店铺）；方案二为 SRL 本土公司 + 合规双法人架构，开店费用 32,000 CNY（含 1 个美客多店铺），维护费 2,000 元/月，4-6 周交付，服务费按 GMV 10% 作税务筹划；方案三（全包方案）3 万人民币，含稳定法人+地址、本土公司注册、本地税号、美客多本土企业店铺、KYC 审核与一对一技术对接群，法人维护/做账报税 2,000 元/月 + 税务筹划销售额的 6%，质保一年，签约后 1 个月交付。三套方案可按需求选择，具体以双方确认方案为准。'
   },
   {
@@ -486,4 +486,9 @@ export function getCountry(slug) {
 
 export function getService(slug) {
   return SERVICES[slug]
+}
+
+// 通用 FAQ 按国家过滤：带 country 标记的条目仅在该国相关页面展示，避免跨国串页
+export function globalFaqFor(countrySlug, items = GLOBAL_FAQ) {
+  return items.filter(f => !f.country || f.country === countrySlug)
 }

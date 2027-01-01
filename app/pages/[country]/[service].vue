@@ -1,5 +1,5 @@
 <script setup>
-import { getCountry, getService, COUNTRIES, GLOBAL_FAQ, SITE } from '~/data/site'
+import { getCountry, getService, COUNTRIES, GLOBAL_FAQ, globalFaqFor, SITE } from '~/data/site'
 import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 definePageMeta({ key: route => route.fullPath })
@@ -16,7 +16,7 @@ if (!country.value || !service.value || !country.value.services.includes(service
 const pageTitle = computed(() => `${country.value.name}${service.value.name}服务商对接｜${SITE.name}`)
 const pageDesc = computed(() => `${country.value.name}${service.value.name}：${service.value.intro} 拉美群英会对接一流服务商，帮您节约寻找与考察时间。`)
 const path = computed(() => `/${country.value.slug}/${service.value.slug}`)
-const faqs = computed(() => [...country.value.faq, ...GLOBAL_FAQ.slice(2, 4)])
+const faqs = computed(() => [...country.value.faq, ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(2, 4))])
 const otherCountries = computed(() => COUNTRIES.filter(c => c.slug !== country.value.slug && c.services.includes(service.value.slug)))
 
 useSiteSeo({

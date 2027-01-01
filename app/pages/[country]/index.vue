@@ -1,5 +1,5 @@
 <script setup>
-import { getCountry, SERVICES, GLOBAL_FAQ, SITE } from '~/data/site'
+import { getCountry, SERVICES, GLOBAL_FAQ, globalFaqFor, SITE } from '~/data/site'
 import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 definePageMeta({ key: route => route.fullPath })
@@ -11,7 +11,7 @@ if (!country.value) {
   throw createError({ statusCode: 404, statusMessage: '未找到该国家频道' })
 }
 
-const faqs = computed(() => [...country.value.faq, ...GLOBAL_FAQ.slice(0, 2)])
+const faqs = computed(() => [...country.value.faq, ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(0, 2))])
 
 useSiteSeo({
   title: computed(() => `${country.value.name}物流${country.value.services.includes('company-registration') ? '与本土公司开店' : ''}服务商对接｜${SITE.name}`),
@@ -27,7 +27,7 @@ useSiteSeo({
       name: `${country.value.name}服务商对接`,
       description: country.value.heroDesc,
       area: country.value.en,
-      serviceType: `${country.value.name}物流、回款软件与合规服务`,
+      serviceType: `${country.value.name}物流与本土公司开店服务`,
       path: `/${country.value.slug}`
     }),
     faqJsonLd(faqs.value)

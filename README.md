@@ -31,7 +31,7 @@ npm run build        # 一键构建（生成 SEO 文件 → 静态预渲染 → 
 ```
 app/
   components/   SiteHeader / SiteFooter / QuoteTable / QuoteTableSrl / FaqAccordion / CtaBand / WechatFloat
-  pages/        首页、三国频道、各国物流/回款页、阿根廷报价页、回款软件(XTransfer)页、FAQ、关于、联系
+  pages/        首页、三国频道、各国物流页、三国本土公司开店报价页、回款软件(XTransfer)页、FAQ、关于、联系
   data/site.js  全站数据源（国家、服务、报价、FAQ、导航）
   composables/  useSiteSeo（meta / canonical / JSON-LD 工具）
   assets/css/   全站样式
@@ -40,13 +40,13 @@ scripts/build.mjs  一键构建脚本（由 site.config.mjs 生成 SEO 文件并
 site.config.mjs    全站唯一配置
 ```
 
-## 页面清单（15 页）
+## 页面清单（13 页）
 
 - `/` 首页
-- `/brazil`、`/brazil/logistics`、`/brazil/payment` 巴西
-- `/argentina`、`/argentina/logistics`、`/argentina/payment`、`/argentina/company-registration` 阿根廷
-- `/mexico`、`/mexico/logistics`、`/mexico/payment` 墨西哥
-- `/payment` 回款软件（XTransfer 专题，含开户专属邀请二维码）
+- `/brazil`、`/brazil/logistics`、`/brazil/company-registration` 巴西
+- `/argentina`、`/argentina/logistics`、`/argentina/company-registration` 阿根廷
+- `/mexico`、`/mexico/logistics`、`/mexico/company-registration` 墨西哥
+- `/payment` 回款软件（XTransfer 专题，含开户专属邀请二维码；三国频道页不再单列回款软件模块）
 - `/faq`、`/about`、`/contact`
 
 ## SEO / GEO
