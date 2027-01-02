@@ -1,5 +1,5 @@
 <script setup>
-import { getCountry, SERVICES, GLOBAL_FAQ, globalFaqFor, SITE } from '~/data/site'
+import { getCountry, SERVICES, GLOBAL_FAQ, MERCADO_COMPARISON, globalFaqFor, SITE } from '~/data/site'
 import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 definePageMeta({ key: route => route.fullPath })
@@ -11,10 +11,11 @@ if (!country.value) {
   throw createError({ statusCode: 404, statusMessage: '未找到该国家频道' })
 }
 
-const faqs = computed(() => [...country.value.faq, ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(0, 2))])
+const faqs = computed(() => [...country.value.faq, ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(0, 2)), ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(6, 9))])
+const comparison = computed(() => MERCADO_COMPARISON.rows.find(r => r.link.startsWith(`/${slug.value}`)))
 
 useSiteSeo({
-  title: computed(() => `${country.value.name}物流${country.value.services.includes('company-registration') ? '与本土公司开店' : ''}服务商对接｜${SITE.name}`),
+  title: computed(() => `${country.value.name}本土店注册（美客多）与服务商对接报价｜${SITE.name}`),
   description: computed(() => country.value.heroDesc),
   keywords: computed(() => country.value.keywords),
   path: computed(() => `/${country.value.slug}`),
@@ -24,10 +25,10 @@ useSiteSeo({
       { name: country.value.name, path: `/${country.value.slug}` }
     ]),
     serviceJsonLd({
-      name: `${country.value.name}服务商对接`,
+      name: `${country.value.name}本土店注册与美客多服务商对接`,
       description: country.value.heroDesc,
       area: country.value.en,
-      serviceType: `${country.value.name}物流与本土公司开店服务`,
+      serviceType: `${country.value.name}本土店注册、美客多本土公司开店与物流服务`,
       path: `/${country.value.slug}`
     }),
     faqJsonLd(faqs.value)
@@ -65,7 +66,35 @@ useSiteSeo({
       </div>
     </section>
 
-    <section class="section bg-white">
+    <section v-if="comparison" class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">美客多本土店注册 · {{ country.name }}</span>
+          <h2>{{ country.name }}本土店注册条件与参考报价</h2>
+          <p>以本土公司主体开美客多（Mercado Libre）店铺，核心在于本地公司、税号与法人 KYC 的合规落地。以下为{{ country.name }}本土店注册的关键信息速览，报价由拉美群英会多方案比对并协助议价。</p>
+        </div>
+        <div class="fact-list">
+          <div class="fact-item">
+            <span class="dot"></span>
+            <div><strong>常见主体与税号</strong><span>{{ comparison.entity }}</span></div>
+          </div>
+          <div class="fact-item">
+            <span class="dot"></span>
+            <div><strong>参考起步报价</strong><span>{{ comparison.price }}（{{ comparison.priceNote }}）</span></div>
+          </div>
+          <div class="fact-item">
+            <span class="dot"></span>
+            <div><strong>平台与合规要点</strong><span>{{ comparison.platform }}</span></div>
+          </div>
+        </div>
+        <div style="margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px;">
+          <NuxtLink :to="comparison.link" class="btn btn-primary">查看{{ country.name }}本土店注册完整方案与报价 →</NuxtLink>
+          <NuxtLink :to="`/${country.slug}/logistics`" class="btn btn-outline">查看{{ country.name }}物流服务商 →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">可对接服务</span>

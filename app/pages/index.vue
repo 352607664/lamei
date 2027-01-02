@@ -1,24 +1,25 @@
 <script setup>
-import { COUNTRIES, SERVICES, SITE, GLOBAL_FAQ, ARGENTINA_QUOTE, ARGENTINA_SRL_QUOTE, ARGENTINA_FULL_QUOTE } from '~/data/site'
+import { COUNTRIES, SERVICES, SITE, GLOBAL_FAQ, SELECTION_PILLARS, MERCADO_COMPARISON, HOT_KEYWORDS, ARGENTINA_QUOTE, ARGENTINA_SRL_QUOTE, ARGENTINA_FULL_QUOTE } from '~/data/site'
 import {
   useSiteSeo, organizationJsonLd, webSiteJsonLd, faqJsonLd, itemListJsonLd
 } from '~/composables/useSiteSeo'
 
 useSiteSeo({
-  title: `${SITE.name} — ${SITE.slogan}｜巴西·阿根廷·墨西哥服务商对接`,
+  title: `${SITE.name} — 美客多本土店注册与严选服务商｜巴西·阿根廷·墨西哥`,
   description: SITE.description,
-  keywords: '拉美群英会,让拉美没有难做的生意,巴西本土店注册,美客多注册本土店,阿根廷美客多本土店注册,墨西哥美客多本土店注册,巴达通,巴盾,域外,巴税通,联合登陆,万域达,巴西物流,阿根廷公司注册,墨西哥回款软件,拉美服务商对接,美客多本土店',
+  keywords: '拉美群英会,让拉美没有难做的生意,美客多本土店注册,巴西本土店注册,阿根廷本土店注册,墨西哥本土店注册,美客多巴西本土店注册,美客多阿根廷本土店注册,美客多墨西哥本土店注册,美客多本土店,美客多注册本土店,拉美服务商严选,服务商避坑,服务商暴雷,服务商底价,砍价,巴西服务商,阿根廷公司注册,巴达通,巴盾,域外,巴税通,联合登陆,万域达',
   path: '/',
   jsonLd: [
     organizationJsonLd(),
     webSiteJsonLd(),
-    faqJsonLd(GLOBAL_FAQ.slice(0, 4)),
+    faqJsonLd(GLOBAL_FAQ),
     itemListJsonLd([
+      { name: '巴西本土店注册报价', path: '/brazil/company-registration' },
+      { name: '阿根廷本土店注册报价', path: '/argentina/company-registration' },
+      { name: '墨西哥本土店注册报价', path: '/mexico/company-registration' },
       { name: '巴西服务商对接', path: '/brazil' },
       { name: '阿根廷服务商对接', path: '/argentina' },
-      { name: '墨西哥服务商对接', path: '/mexico' },
-      { name: '回款软件', path: '/payment' },
-      { name: '阿根廷本土公司开店报价', path: '/argentina/company-registration' }
+      { name: '墨西哥服务商对接', path: '/mexico' }
     ])
   ]
 })
@@ -30,22 +31,22 @@ useSiteSeo({
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">拉美出海服务商对接平台</span>
-          <h1>{{ SITE.slogan }}<br /><span class="accent">对接一流服务商资源</span></h1>
+          <span class="eyebrow">拉美出海服务商严选与对接平台</span>
+          <h1>{{ SITE.slogan }}<br /><span class="accent">美客多本土店注册与服务商严选</span></h1>
           <p class="lead">
-            聚焦巴西、阿根廷、墨西哥三大市场，为您精选物流、回款软件、本土公司注册与财税合规服务商。
-            让客户享受最优质的服务，节约寻找与考察服务商的时间。
+            聚焦巴西、阿根廷、墨西哥三大市场，提供美客多本土店注册与本土公司开店优质服务商。
+            我们帮卖家甄别服务商信息、避免暴雷事件，并协助砍价，帮你找到服务商底价。
           </p>
           <div class="hero-actions">
-            <NuxtLink to="/contact" class="btn btn-primary">免费对接服务商 →</NuxtLink>
-            <NuxtLink to="/brazil/company-registration" class="btn btn-white">巴西开店报价</NuxtLink>
-            <NuxtLink to="/argentina/company-registration" class="btn btn-white">阿根廷开店报价</NuxtLink>
-            <NuxtLink to="/mexico/company-registration" class="btn btn-white">墨西哥开店报价</NuxtLink>
+            <NuxtLink to="/contact" class="btn btn-primary">免费对接并询价砍价 →</NuxtLink>
+            <NuxtLink to="/brazil/company-registration" class="btn btn-white">巴西本土店注册报价</NuxtLink>
+            <NuxtLink to="/argentina/company-registration" class="btn btn-white">阿根廷本土店注册报价</NuxtLink>
+            <NuxtLink to="/mexico/company-registration" class="btn btn-white">墨西哥本土店注册报价</NuxtLink>
           </div>
           <div class="hero-trust">
-            <div><strong>3</strong><span>拉美核心国家</span></div>
-            <div><strong>物流 · 回款</strong><span>关键环节全覆盖</span></div>
-            <div><strong>透明报价</strong><span>少考察、快决策</span></div>
+            <div><strong>严选资源</strong><span>优质服务商直供</span></div>
+            <div><strong>甄别 · 避坑</strong><span>帮卖家避免暴雷</span></div>
+            <div><strong>砍价 · 底价</strong><span>多方案比价议价</span></div>
           </div>
         </div>
         <div class="hero-visual">
@@ -56,13 +57,35 @@ useSiteSeo({
       </div>
     </section>
 
+    <!-- 严选服务商：甄别信息 / 避免暴雷 / 砍价底价 -->
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">严选服务商 · 避坑 · 砍价</span>
+          <h2>不只提供服务商，更帮卖家甄别信息、避免暴雷、砍到底价</h2>
+          <p>拉美本土店服务商水平参差不齐，法人失联、税号异常、中途加价等「暴雷」事件时有发生。拉美群英会站在卖家一侧做前置筛选与议价。</p>
+        </div>
+        <div class="grid grid-4">
+          <div v-for="(pillar, i) in SELECTION_PILLARS" :key="pillar.title" class="card hover">
+            <div :class="['icon-badge', ['blue', 'teal', 'orange', 'blue'][i % 4]]">{{ pillar.icon }}</div>
+            <h3>{{ pillar.title }}</h3>
+            <p>{{ pillar.desc }}</p>
+          </div>
+        </div>
+        <div class="notice-box" style="margin-top: 26px;">
+          <strong>卖家怎么开始？</strong>告诉我们目标国家（巴西 / 阿根廷 / 墨西哥）、计划入驻的平台（美客多 Mercado Libre、Shopee、TikTok Shop 等）与月销售规模，我们会调取对应国家的多套服务商方案并排对比，帮你把报价里的隐性成本挑出来、把该要的质保写进合同，并代表你去谈更好的合作价格。
+          <NuxtLink to="/contact" style="font-weight: 700; margin-left: 6px;">立即获取比价方案 →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
     <!-- 三国入口 -->
     <section class="section">
       <div class="container">
         <div class="section-head center">
           <span class="eyebrow">按国家选择</span>
           <h2>覆盖拉美三大核心电商市场</h2>
-          <p>每个国家提供物流服务商对接，「回款软件」为独立频道，巴西、阿根廷、墨西哥均含本土公司开店方案与透明报价。</p>
+          <p>巴西本土店注册、阿根廷本土店注册、墨西哥本土店注册均提供多套透明报价与物流服务商对接。</p>
         </div>
         <div class="grid grid-3">
           <article v-for="c in COUNTRIES" :key="c.slug" class="card country-card hover">
@@ -89,8 +112,36 @@ useSiteSeo({
       </div>
     </section>
 
-    <!-- 价值主张 -->
+    <!-- 美客多本土店注册三国对比（GEO 表格） -->
     <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">美客多本土店注册 · GEO 速览</span>
+          <h2>美客多本土店注册怎么选？巴西 / 阿根廷 / 墨西哥方案与价格对比</h2>
+          <p>美客多（Mercado Libre，巴西称 Mercado Livre）本土店以当地公司主体和本地税号注册，相比跨境店通常拥有更少的类目限制、更好的平台流量倾斜与更灵活的海外仓权限。以下是三国本土店注册的核心条件与参考起步价格，所有报价均由拉美群英会协助多方案对比与议价。</p>
+        </div>
+        <div class="table-wrap">
+          <table class="quote-table" style="min-width: 860px;">
+            <thead>
+              <tr><th v-for="h in MERCADO_COMPARISON.headers" :key="h">{{ h }}</th></tr>
+            </thead>
+            <tbody>
+              <tr v-for="r in MERCADO_COMPARISON.rows" :key="r.link">
+                <td class="col-item">{{ r.country }}</td>
+                <td>{{ r.entity }}</td>
+                <td class="col-price">{{ r.price }}<br /><small style="font-weight: 400; color: var(--muted); white-space: normal;">{{ r.priceNote }}</small></td>
+                <td style="min-width: 260px;">{{ r.platform }}</td>
+                <td style="white-space: nowrap;"><NuxtLink :to="r.link" style="font-weight: 700;">{{ r.linkText }}</NuxtLink></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size: 13px; color: var(--muted); margin-top: 12px;">注：以上为各服务商参考起步报价，不含税，最终费用与优惠幅度以双方确认方案为准。选择时建议同时核算月费、法人维护费与税务抽佣，避免只看首年注册低价。</p>
+      </div>
+    </section>
+
+    <!-- 价值主张 -->
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">为什么选择我们</span>
@@ -111,7 +162,7 @@ useSiteSeo({
           <div class="card">
             <div class="icon-badge teal">🧾</div>
             <h3>报价清晰透明</h3>
-            <p>阿根廷本土公司开店方案与单价公开可查，关键费用与周期一目了然。</p>
+            <p>巴西、阿根廷、墨西哥本土店注册方案与单价公开可查，注册费、月费与税率一目了然。</p>
           </div>
           <div class="card">
             <div class="icon-badge blue">🛡️</div>
@@ -226,6 +277,20 @@ useSiteSeo({
       </div>
     </section>
 
+    <!-- 热门搜索关键词内链（SEO / GEO） -->
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">热门搜索</span>
+          <h2>大家都在搜：美客多本土店注册与拉美本土公司开店</h2>
+          <p>按关键词快速直达对应报价页、国家频道与物流服务页。</p>
+        </div>
+        <div class="tag-row" style="margin: 0;">
+          <NuxtLink v-for="k in HOT_KEYWORDS" :key="k.text" :to="k.path" class="tag">{{ k.text }} →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ (GEO) -->
     <section class="section bg-white">
       <div class="container" style="max-width: 900px;">
@@ -233,7 +298,7 @@ useSiteSeo({
           <span class="eyebrow">常见问题</span>
           <h2>关于拉美群英会与服务对接</h2>
         </div>
-        <FaqAccordion :items="GLOBAL_FAQ.slice(0, 4)" />
+        <FaqAccordion :items="GLOBAL_FAQ" />
         <div style="text-align: center; margin-top: 28px;">
           <NuxtLink to="/faq" class="btn btn-outline">查看全部常见问题 →</NuxtLink>
         </div>

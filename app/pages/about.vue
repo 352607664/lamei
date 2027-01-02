@@ -1,15 +1,22 @@
 <script setup>
-import { SITE, COUNTRIES } from '~/data/site'
-import { useSiteSeo, organizationJsonLd, breadcrumbJsonLd } from '~/composables/useSiteSeo'
+import { SITE, COUNTRIES, SELECTION_PILLARS } from '~/data/site'
+import { useSiteSeo, organizationJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 useSiteSeo({
-  title: `关于我们｜${SITE.name} · ${SITE.slogan}`,
-  description: `${SITE.name}的使命是「${SITE.slogan}」：对接巴西、阿根廷、墨西哥一流服务商资源，让客户享受最优质的服务，节约找服务商与考察的时间。`,
-  keywords: '拉美群英会,关于拉美群英会,拉美服务商平台,拉美出海服务,巴西阿根廷墨西哥服务商',
+  title: `关于我们｜${SITE.name} · 美客多本土店注册与严选服务商`,
+  description: `${SITE.name}的使命是「${SITE.slogan}」：严选巴西、阿根廷、墨西哥优质服务商，专注美客多本土店注册与本土公司开店报价，帮卖家甄别服务商信息、避免暴雷，并协助砍价争取服务商底价。`,
+  keywords: '拉美群英会,关于拉美群英会,美客多本土店注册,巴西本土店注册,阿根廷本土店注册,墨西哥本土店注册,拉美服务商严选,服务商避坑,避免暴雷,服务商底价,拉美出海服务',
   path: '/about',
   jsonLd: [
     organizationJsonLd(),
-    breadcrumbJsonLd([{ name: '首页', path: '/' }, { name: '关于我们', path: '/about' }])
+    breadcrumbJsonLd([{ name: '首页', path: '/' }, { name: '关于我们', path: '/about' }]),
+    serviceJsonLd({
+      name: '拉美本土店服务商严选、避坑与砍价服务',
+      description: '严选巴西、阿根廷、墨西哥优质服务商，帮卖家甄别服务商信息、避免暴雷，并协助砍价争取服务商底价。',
+      area: 'Brazil, Argentina, Mexico',
+      serviceType: '服务商甄选、风险评估与议价对接',
+      path: '/about'
+    })
   ]
 })
 </script>
@@ -48,8 +55,30 @@ useSiteSeo({
     <section class="section bg-white">
       <div class="container">
         <div class="section-head center">
+          <span class="eyebrow">我们怎么帮卖家</span>
+          <h2>严选服务商、甄别信息、避免暴雷、砍价到底价</h2>
+          <p>拉美本土店服务商水平参差不齐，法人失联、税号异常、中途加价等「暴雷」事件时有发生。我们站在卖家一侧，做前置筛选与议价。</p>
+        </div>
+        <div class="grid grid-4">
+          <div v-for="(pillar, i) in SELECTION_PILLARS" :key="pillar.title" class="card hover">
+            <div :class="['icon-badge', ['blue', 'teal', 'orange', 'blue'][i % 4]]">{{ pillar.icon }}</div>
+            <h3>{{ pillar.title }}</h3>
+            <p>{{ pillar.desc }}</p>
+          </div>
+        </div>
+        <div class="notice-box" style="margin-top: 26px;">
+          <strong>核心定位：</strong>不只是「介绍服务商」，而是帮卖家核验主体、税号、法人与质保条款，排查暴雷风险；同时把巴西、阿根廷、墨西哥多套方案并排比价，拆解注册费、月费、税率与 GMV 抽佣，协助向服务商争取底价或更优合作条件（具体优惠幅度以服务商最终确认为准）。
+          <NuxtLink to="/contact" style="font-weight: 700; margin-left: 6px;">免费咨询与比价 →</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
           <span class="eyebrow">覆盖范围</span>
           <h2>聚焦拉美三大核心市场</h2>
+          <p>巴西本土店注册、阿根廷本土店注册、墨西哥本土店注册均提供多套服务商方案与透明报价。</p>
         </div>
         <div class="grid grid-3">
           <NuxtLink v-for="c in COUNTRIES" :key="c.slug" :to="`/${c.slug}`" class="card hover">

@@ -1,5 +1,5 @@
 <script setup>
-import { getCountry, getService, COUNTRIES, GLOBAL_FAQ, globalFaqFor, SITE } from '~/data/site'
+import { getCountry, getService, COUNTRIES, GLOBAL_FAQ, SERVICE_FAQ, globalFaqFor, SITE } from '~/data/site'
 import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 definePageMeta({ key: route => route.fullPath })
@@ -13,16 +13,22 @@ if (!country.value || !service.value || !country.value.services.includes(service
   throw createError({ statusCode: 404, statusMessage: '未找到该服务页面' })
 }
 
-const pageTitle = computed(() => `${country.value.name}${service.value.name}服务商对接｜${SITE.name}`)
-const pageDesc = computed(() => `${country.value.name}${service.value.name}：${service.value.intro} 拉美群英会对接一流服务商，帮您节约寻找与考察时间。`)
+const pageTitle = computed(() => serviceSlug.value === 'logistics'
+  ? `${country.value.name}物流服务商对接｜美客多本土店头程清关与FULL仓`
+  : `${country.value.name}${service.value.name}服务商对接｜${SITE.name}`)
+const pageDesc = computed(() => serviceSlug.value === 'logistics'
+  ? `${country.value.name}物流服务商对接：覆盖头程、清关、海外仓与美客多 FULL 仓入仓，面向美客多本土店卖家。拉美群英会严选物流服务商、核验清关资质与赔付条款，协助比价砍价，避免物流暴雷。`
+  : `${country.value.name}${service.value.name}：${service.value.intro} 拉美群英会严选服务商并协助比价砍价。`)
 const path = computed(() => `/${country.value.slug}/${service.value.slug}`)
-const faqs = computed(() => [...country.value.faq, ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(2, 4))])
+const faqs = computed(() => [...country.value.faq, ...globalFaqFor(country.value.slug, GLOBAL_FAQ.slice(2, 4)), ...(SERVICE_FAQ[serviceSlug.value] || [])])
 const otherCountries = computed(() => COUNTRIES.filter(c => c.slug !== country.value.slug && c.services.includes(service.value.slug)))
 
 useSiteSeo({
   title: pageTitle,
   description: pageDesc,
-  keywords: computed(() => `${country.value.name}${service.value.name},${country.value.keywords}`),
+  keywords: computed(() => serviceSlug.value === 'logistics'
+    ? `${country.value.name}物流,${country.value.name}物流服务商,${country.value.name}美客多物流,${country.value.name}本土店物流,美客多本土店头程,美客多FULL仓,${country.value.name}清关,${country.value.name}海外仓,${country.value.keywords}`
+    : `${country.value.name}${service.value.name},${country.value.keywords}`),
   path,
   jsonLd: computed(() => [
     breadcrumbJsonLd([
@@ -53,7 +59,7 @@ useSiteSeo({
           <span class="sep">/</span>
           <span>{{ service.name }}</span>
         </nav>
-        <h1>{{ country.flag }} {{ country.name }}{{ service.name }}服务商对接</h1>
+        <h1>{{ country.flag }} {{ country.name }}{{ service.name }}服务商对接<template v-if="serviceSlug === 'logistics'">（美客多本土店）</template></h1>
         <p class="lead">{{ service.intro }}</p>
       </div>
     </section>
@@ -83,6 +89,13 @@ useSiteSeo({
             <p style="font-size: 14px;">拉美收款就用 XTransfer，支持{{ country.name }}本地本币收款、7*24H 快速到账换汇，扫码即可免费开户。具体费率与条件以官方核定为准。</p>
           </div>
           <NuxtLink to="/payment" class="btn btn-primary btn-sm">查看 XTransfer 介绍与开户二维码 →</NuxtLink>
+        </div>
+        <div v-if="serviceSlug === 'logistics'" class="info-card" style="margin-top: 28px; border-left: 4px solid var(--orange); display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between;">
+          <div style="max-width: 640px;">
+            <h3 style="margin-bottom: 6px;">美客多本土店 + {{ country.name }}物流一站式对接</h3>
+            <p style="font-size: 14px;">打算用本土公司主体开美客多（Mercado Libre）店铺？{{ country.name }}本土店注册与物流可以同步推进：先核验本地公司主体、税号与法人 KYC 方案，再匹配覆盖头程、清关与 FULL 仓入仓的物流服务商，拉美群英会全程协助比价与砍价。</p>
+          </div>
+          <NuxtLink :to="`/${country.slug}/company-registration`" class="btn btn-primary btn-sm">查看{{ country.name }}本土店注册报价 →</NuxtLink>
         </div>
       </div>
     </section>

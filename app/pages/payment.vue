@@ -69,7 +69,7 @@ const faqs = [
 useSiteSeo({
   title,
   description: desc,
-  keywords: 'XTransfer,回款软件,XTransfer拉美收款,XTransfer开户,亚马逊多站点回款,拉美本地收款账户,巴西回款,墨西哥回款,阿根廷回款,合规结汇',
+  keywords: 'XTransfer,回款软件,XTransfer拉美收款,XTransfer开户,亚马逊多站点回款,美客多本土店回款,美客多回款,拉美本地收款账户,巴西回款,墨西哥回款,阿根廷回款,合规结汇',
   path,
   jsonLd: [
     breadcrumbJsonLd([{ name: '首页', path: '/' }, { name: '回款软件', path }]),

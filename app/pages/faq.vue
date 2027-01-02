@@ -9,8 +9,8 @@ const allFaq = computed(() => [
 
 useSiteSeo({
   title: `常见问题 FAQ｜${SITE.name}`,
-  description: `关于${SITE.name}、巴西/阿根廷/墨西哥物流与回款软件、阿根廷本土公司注册报价与美客多开店常见问题解答。`,
-  keywords: '拉美电商常见问题,阿根廷公司注册多少钱,巴西物流怎么选,墨西哥回款,美客多本土店FAQ',
+  description: `关于${SITE.name}、美客多本土店注册（巴西/阿根廷/墨西哥本土店注册）、服务商避坑砍价与本土公司开店报价的常见问题解答。`,
+  keywords: '美客多本土店注册,巴西本土店注册,阿根廷本土店注册,墨西哥本土店注册,服务商避坑,服务商底价,美客多本土店,美客多本土店FAQ',
   path: '/faq',
   jsonLd: [
     breadcrumbJsonLd([{ name: '首页', path: '/' }, { name: '常见问题', path: '/faq' }]),
@@ -25,7 +25,7 @@ useSiteSeo({
       <div class="container">
         <nav class="breadcrumb"><NuxtLink to="/">首页</NuxtLink><span class="sep">/</span><span>常见问题</span></nav>
         <h1>常见问题 FAQ</h1>
-        <p class="lead">关于拉美群英会、三国物流与回款软件、阿根廷本土公司开店报价的集中解答。</p>
+        <p class="lead">关于美客多本土店注册、服务商严选避坑与砍价底价、三国本土公司开店报价的集中解答。</p>
       </div>
     </section>
 

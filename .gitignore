@@ -8,6 +8,8 @@ dist/
 
 # local caches
 .npm-cache/
+.npm-cache-tmp/
+.nm-fresh/
 .screenshots/
 
 # logs

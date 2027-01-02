@@ -51,7 +51,7 @@ export function organizationJsonLd() {
     slogan: SITE.slogan,
     mission: SITE.mission,
     areaServed: ['Brazil', 'Argentina', 'Mexico', 'Latin America'],
-    knowsAbout: ['巴西物流', '阿根廷公司注册', '墨西哥回款软件', '拉美电商合规', '美客多本土店'],
+    knowsAbout: ['美客多本土店注册', '巴西本土店注册', '阿根廷本土店注册', '墨西哥本土店注册', '美客多本土店', '美客多（Mercado Libre）', '拉美服务商严选与避坑', '巴西物流', '阿根廷公司注册', '墨西哥公司注册', '拉美电商合规'],
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer service',

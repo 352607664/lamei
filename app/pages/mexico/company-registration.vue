@@ -3,8 +3,8 @@ import { MEXICO_CHENER_QUOTE, MEXICO_ZHOUDU_QUOTE, GLOBAL_FAQ, getCountry } from
 import { useSiteSeo, faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from '~/composables/useSiteSeo'
 
 const mexico = getCountry('mexico')
-const title = '墨西哥本土公司注册服务方案和报价｜深圳辰尔财务 / 洲渡电子商务'
-const desc = '墨西哥本土公司注册两套服务商方案：深圳辰尔财务（SA 双公司）注册 26,500 元/公司、两家合卖 50,000 元、最快 2 个月下号、税号独家享有；洲渡电子商务 RFC 税号 / SAS 单平台 1.5 万起、SAS 代注册（一）2 万、（二）3 万、SA 双墨 5 万、SAS 升级 SA 2 万，做账首年免费，质保 1-3 年。'
+const title = '墨西哥本土店注册（美客多 RFC）报价｜深圳辰尔财务 / 洲渡电子商务'
+const desc = '墨西哥本土店注册与美客多本土公司注册两套服务商方案：深圳辰尔财务（SA 双公司）注册 26,500 元/公司、两家合卖 50,000 元、最快 2 个月下号、税号独家享有；洲渡电子商务 RFC 税号 / SAS 单平台 1.5 万起、SAS 代注册（一）2 万、（二）3 万、SA 双墨 5 万、SAS 升级 SA 2 万，做账首年免费，质保 1-3 年。拉美群英会协助核验税号归属、比价砍价。'
 const path = '/mexico/company-registration'
 
 const faqs = [
@@ -55,7 +55,7 @@ const offerJsonLd = {
 useSiteSeo({
   title,
   description: desc,
-  keywords: '墨西哥美客多本土店注册,墨西哥本土公司注册,墨西哥公司注册报价,墨西哥RFC税号,墨西哥SAS,墨西哥SA,美客多注册本土店,深圳辰尔财务,洲渡电子商务,美客多墨西哥,墨西哥本土店,墨西哥开店',
+  keywords: '墨西哥本土店注册,美客多墨西哥本土店注册,美客多本土店注册,墨西哥美客多本土店注册,墨西哥本土公司注册,墨西哥公司注册报价,墨西哥RFC税号,墨西哥SAS,墨西哥SA,美客多注册本土店,深圳辰尔财务,洲渡电子商务,美客多墨西哥,墨西哥本土店,墨西哥开店',
   path,
   jsonLd: [
     breadcrumbJsonLd([
@@ -87,8 +87,8 @@ useSiteSeo({
           <span class="sep">/</span>
           <span>本土公司注册报价</span>
         </nav>
-        <h1>🇲🇽 墨西哥本土公司注册服务方案和报价</h1>
-        <p class="lead">两套服务商方案可选：方案一深圳辰尔财务（SA 双公司，税号独家享有、无营业额限制、最快 2 个月下号）；方案二洲渡电子商务（RFC 税号 / SAS 单平台 / SAS 代注册（一）（二）/ SA 双墨 / 主体升级，多档可选，质保 1-3 年）。价格透明、流程清晰。</p>
+        <h1>🇲🇽 墨西哥本土店注册（美客多）服务方案和报价</h1>
+        <p class="lead">两套服务商方案可选：方案一深圳辰尔财务（SA 双公司，税号独家享有、无营业额限制、最快 2 个月下号）；方案二洲渡电子商务（RFC 税号 / SAS 单平台 / SAS 代注册（一）（二）/ SA 双墨 / 主体升级，多档可选，质保 1-3 年）。价格透明、流程清晰，拉美群英会协助核验服务商资质避免暴雷，并帮你比价砍价。</p>
       </div>
     </section>
 
